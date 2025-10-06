@@ -1,5 +1,7 @@
+import Navbar from "@/components/Navbar";
 import "./globals.css";
 import { Inter } from "next/font/google";
+import Footer from "@/components/Footer";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -20,9 +22,11 @@ export default function RootLayout({ children }) {
               lg:max-w-[768px]
               md:max-w-[640px]
               sm:max-w-[475px]
-              mx-auto px-20 bg-purple-700"
+              mx-auto"
           >
+            <Navbar />
             {children}
+            <Footer />
           </div>
         </div>
       </body>
