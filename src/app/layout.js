@@ -18,7 +18,7 @@ export default function RootLayout({ children }) {
       <body className={inter.className}>
         <ThemeContextProvider>
           <ThemeProvider>
-            <div className="w-full  bg-[var(--bg)] text-[var(--textColor)]">
+            <div className="w-full p-4  bg-[var(--bg)] text-[var(--textColor)]">
               <div
                 className="max-w-[1536px]
               2xl:max-w-[1336px]

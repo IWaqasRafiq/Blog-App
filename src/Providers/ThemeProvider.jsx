@@ -1,17 +1,12 @@
-"use client";
+"use client"
 import { ThemeContext } from "@/context/ThemeContext";
-import { useContext, useEffect } from "react";
+import React, { useContext } from "react";
 
-const ThemeProvider = ({ children }) => {
+
+const ThemeProvider = ({children}) => {
   const { theme } = useContext(ThemeContext);
 
-  useEffect(() => {
-    const root = document.documentElement;
-    root.classList.remove("light", "dark");
-    root.classList.add(theme);
-  }, [theme]);
-
-  return <>{children}</>;
+  return <div className={theme}>{children}</div>;
 };
 
 export default ThemeProvider;

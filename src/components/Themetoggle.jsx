@@ -6,7 +6,7 @@ import React, { useContext } from 'react'
 const Themetoggle = () => {
 
   const {theme} = useContext(ThemeContext)
-  console.log(theme);
+  console.log("Theme:", theme);
   
   return (
     <div className='toggle flex items-center justify-between relative bg-black p-1 rounded-full cursor-pointer'>

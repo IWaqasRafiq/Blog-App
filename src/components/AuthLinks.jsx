@@ -5,8 +5,8 @@ const AuthLinks = () => {
 
     const state = "unauthenticated"
   return (
-    <div className='auth-links flex flex-row gap-4'>
-      { state === "unauthenticated" ? (
+    <div className='auth-links flex flex-col gap-4 md:flex-row'>
+      { state === "authenticated" ? (
             <Link href="/login">Login</Link>
       ) : (
         <>      
